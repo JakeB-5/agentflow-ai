@@ -22,7 +22,8 @@ export function initializeDatabase(): void {
       description TEXT,
       metadata TEXT,
       first_seen_at TEXT NOT NULL DEFAULT (datetime('now')),
-      last_seen_at TEXT NOT NULL DEFAULT (datetime('now'))
+      last_seen_at TEXT NOT NULL DEFAULT (datetime('now')),
+      deleted_at TEXT
     );
 
     CREATE INDEX IF NOT EXISTS idx_agents_project_id ON agents(project_id);

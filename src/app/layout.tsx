@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Sidebar } from "@/components/layout/sidebar";
+import { Header } from "@/components/layout/header";
+import { SWRProvider } from "@/components/providers/swr-provider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,8 +26,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="min-h-full bg-zinc-50 dark:bg-zinc-950">{children}</body>
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} dark h-full`}>
+      <body className="flex h-full bg-slate-950 text-slate-100 antialiased">
+        <SWRProvider>
+          <Sidebar />
+          <div className="flex flex-1 flex-col overflow-hidden">
+            <Header />
+            <main className="flex-1 overflow-y-auto p-6">
+              {children}
+            </main>
+          </div>
+        </SWRProvider>
+      </body>
     </html>
   );
 }

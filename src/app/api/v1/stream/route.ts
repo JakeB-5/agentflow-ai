@@ -29,11 +29,17 @@ export function GET() {
         }
       }, 30000);
 
-      // Cleanup when client disconnects
-      return () => {
+      // Store cleanup refs on controller for cancel()
+      (controller as unknown as { _cleanup: () => void })._cleanup = () => {
         clearInterval(keepAlive);
         unsubscribe();
       };
+    },
+    cancel(controller) {
+      const ctrl = controller as unknown as { _cleanup?: () => void };
+      if (ctrl._cleanup) {
+        ctrl._cleanup();
+      }
     },
   });
 

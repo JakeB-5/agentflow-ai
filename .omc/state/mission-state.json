@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-03-19T09:02:25.491Z",
+  "updatedAt": "2026-03-19T09:21:51.647Z",
   "missions": [
     {
       "id": "session:360d055d-473a-4eb6-89db-05ade89338a3:none",
@@ -7,15 +7,15 @@
       "name": "none",
       "objective": "Session mission",
       "createdAt": "2026-03-19T09:01:10.845Z",
-      "updatedAt": "2026-03-19T09:02:25.491Z",
+      "updatedAt": "2026-03-19T09:21:51.647Z",
       "status": "running",
-      "workerCount": 3,
+      "workerCount": 13,
       "taskCounts": {
-        "total": 3,
+        "total": 13,
         "pending": 0,
         "blocked": 0,
-        "inProgress": 2,
-        "completed": 1,
+        "inProgress": 5,
+        "completed": 8,
         "failed": 0
       },
       "agents": [
@@ -33,47 +33,147 @@
           "name": "frontend-dev:a9d0371",
           "role": "frontend-dev",
           "ownership": "a9d0371b2e7ba56bf",
-          "status": "running",
+          "status": "done",
           "currentStep": null,
-          "latestUpdate": null,
+          "latestUpdate": "completed",
           "completedSummary": null,
-          "updatedAt": "2026-03-19T09:02:01.517Z"
+          "updatedAt": "2026-03-19T09:10:49.440Z"
         },
         {
           "name": "sdk-dev:abdb6d5",
           "role": "sdk-dev",
           "ownership": "abdb6d56b4d7c8a78",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:07:50.213Z"
+        },
+        {
+          "name": "backend-dev:afbfa62",
+          "role": "backend-dev",
+          "ownership": "afbfa62b8a8f78a3f",
           "status": "running",
           "currentStep": null,
           "latestUpdate": null,
           "completedSummary": null,
-          "updatedAt": "2026-03-19T09:02:25.491Z"
+          "updatedAt": "2026-03-19T09:03:13.709Z"
+        },
+        {
+          "name": "sdk-dev:a362c78",
+          "role": "sdk-dev",
+          "ownership": "a362c780fd7519e6c",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:08:05.559Z"
+        },
+        {
+          "name": "sdk-dev:addb435",
+          "role": "sdk-dev",
+          "ownership": "addb435ec263ef867",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:08:05.720Z"
+        },
+        {
+          "name": "frontend-dev:a193b1c",
+          "role": "frontend-dev",
+          "ownership": "a193b1c4ca9c91b78",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:11:17.815Z"
+        },
+        {
+          "name": "architect:ac06cf7",
+          "role": "architect",
+          "ownership": "ac06cf70b0e86021b",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:13:52.402Z"
+        },
+        {
+          "name": "frontend-dev:a134df8",
+          "role": "frontend-dev",
+          "ownership": "a134df8ab8fed5c88",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:11:17.976Z"
+        },
+        {
+          "name": "architect:a1cb562",
+          "role": "architect",
+          "ownership": "a1cb5627b434c9cb3",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:14:11.836Z"
+        },
+        {
+          "name": "fixer:a9aeac1",
+          "role": "fixer",
+          "ownership": "a9aeac1e63c2164df",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:20:25.666Z"
+        },
+        {
+          "name": "architect:a81aa4a",
+          "role": "architect",
+          "ownership": "a81aa4a1322c5da5c",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:14:56.615Z"
+        },
+        {
+          "name": "fixer:a0ba60d",
+          "role": "fixer",
+          "ownership": "a0ba60d9ebe168395",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:21:51.647Z"
         }
       ],
       "timeline": [
         {
-          "id": "session-stop:a8c3e6fd0fd3fe839:2026-03-19T09:01:37.304Z",
-          "at": "2026-03-19T09:01:37.304Z",
+          "id": "session-start:a81aa4a1322c5da5c:2026-03-19T09:14:56.615Z",
+          "at": "2026-03-19T09:14:56.615Z",
+          "kind": "update",
+          "agent": "architect:a81aa4a",
+          "detail": "started architect:a81aa4a",
+          "sourceKey": "session-start:a81aa4a1322c5da5c"
+        },
+        {
+          "id": "session-stop:a9aeac1e63c2164df:2026-03-19T09:20:25.666Z",
+          "at": "2026-03-19T09:20:25.666Z",
           "kind": "completion",
-          "agent": "backend-dev:a8c3e6f",
+          "agent": "fixer:a9aeac1",
           "detail": "completed",
-          "sourceKey": "session-stop:a8c3e6fd0fd3fe839"
+          "sourceKey": "session-stop:a9aeac1e63c2164df"
         },
         {
-          "id": "session-start:a9d0371b2e7ba56bf:2026-03-19T09:02:01.517Z",
-          "at": "2026-03-19T09:02:01.517Z",
+          "id": "session-start:a0ba60d9ebe168395:2026-03-19T09:21:51.647Z",
+          "at": "2026-03-19T09:21:51.647Z",
           "kind": "update",
-          "agent": "frontend-dev:a9d0371",
-          "detail": "started frontend-dev:a9d0371",
-          "sourceKey": "session-start:a9d0371b2e7ba56bf"
-        },
-        {
-          "id": "session-start:abdb6d56b4d7c8a78:2026-03-19T09:02:25.491Z",
-          "at": "2026-03-19T09:02:25.491Z",
-          "kind": "update",
-          "agent": "sdk-dev:abdb6d5",
-          "detail": "started sdk-dev:abdb6d5",
-          "sourceKey": "session-start:abdb6d56b4d7c8a78"
+          "agent": "fixer:a0ba60d",
+          "detail": "started fixer:a0ba60d",
+          "sourceKey": "session-start:a0ba60d9ebe168395"
         }
       ]
     }

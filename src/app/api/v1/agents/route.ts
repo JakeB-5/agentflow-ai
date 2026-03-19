@@ -31,7 +31,7 @@ export async function GET(request: NextRequest) {
     }
 
     const total = (db.prepare(
-      "SELECT COUNT(*) as count FROM agents WHERE project_id = ?"
+      "SELECT COUNT(*) as count FROM agents WHERE project_id = ? AND deleted_at IS NULL"
     ).get(project.id) as { count: number }).count;
 
     const rows = db.prepare(`
@@ -46,7 +46,7 @@ export async function GET(request: NextRequest) {
         END as success_rate
       FROM agents a
       LEFT JOIN traces t ON t.agent_id = a.id
-      WHERE a.project_id = ?
+      WHERE a.project_id = ? AND a.deleted_at IS NULL
       GROUP BY a.id
       ORDER BY a.last_seen_at DESC
       LIMIT ? OFFSET ?

@@ -34,7 +34,7 @@ export async function GET(
         END as success_rate
       FROM agents a
       LEFT JOIN traces t ON t.agent_id = a.id
-      WHERE a.id = ?
+      WHERE a.id = ? AND a.deleted_at IS NULL
       GROUP BY a.id
     `).get(agentId);
 
@@ -127,7 +127,9 @@ export async function DELETE(
 
     const { agentId } = await params;
     const db = getDb();
-    const result = db.prepare("DELETE FROM agents WHERE id = ?").run(agentId);
+    const result = db.prepare(
+      "UPDATE agents SET deleted_at = datetime('now') WHERE id = ? AND deleted_at IS NULL"
+    ).run(agentId);
 
     if (result.changes === 0) {
       return NextResponse.json({ error: "Agent not found" }, { status: 404 });

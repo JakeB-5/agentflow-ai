@@ -1,7 +1,7 @@
 {
-  "tool_name": "Read",
-  "tool_input_preview": "{\"file_path\":\"/Users/jin/projects/anylabs/any23/.omc/architecture.md\"}",
-  "error": "File does not exist. Note: your current working directory is /Users/jin/projects/anylabs/any23.",
-  "timestamp": "2026-03-19T09:02:31.421Z",
-  "retry_count": 2
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"git add -A -- . ':!.omc' && git status -s | head -60\",\"description\":\"Stage all files except .omc\"}",
+  "error": "Exit code 1\n다음 경로는 .gitignore 파일 중 하나 때문에 무시합니다:\n.omc\nhint: Use -f if you really want to add them.\nhint: Disable this message with \"git config set advice.addIgnoredFile false\"",
+  "timestamp": "2026-03-19T09:24:37.669Z",
+  "retry_count": 1
 }

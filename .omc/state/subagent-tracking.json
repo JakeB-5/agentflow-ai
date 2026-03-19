@@ -14,18 +14,102 @@
       "agent_type": "frontend-dev",
       "started_at": "2026-03-19T09:02:01.517Z",
       "parent_mode": "none",
-      "status": "running"
+      "status": "completed",
+      "completed_at": "2026-03-19T09:10:49.440Z",
+      "duration_ms": 527923
     },
     {
       "agent_id": "abdb6d56b4d7c8a78",
       "agent_type": "sdk-dev",
       "started_at": "2026-03-19T09:02:25.491Z",
       "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:07:50.213Z",
+      "duration_ms": 324722
+    },
+    {
+      "agent_id": "afbfa62b8a8f78a3f",
+      "agent_type": "backend-dev",
+      "started_at": "2026-03-19T09:03:13.709Z",
+      "parent_mode": "none",
+      "status": "running"
+    },
+    {
+      "agent_id": "a362c780fd7519e6c",
+      "agent_type": "sdk-dev",
+      "started_at": "2026-03-19T09:07:50.368Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:08:05.559Z",
+      "duration_ms": 15191
+    },
+    {
+      "agent_id": "addb435ec263ef867",
+      "agent_type": "sdk-dev",
+      "started_at": "2026-03-19T09:08:05.720Z",
+      "parent_mode": "none",
+      "status": "running"
+    },
+    {
+      "agent_id": "a193b1c4ca9c91b78",
+      "agent_type": "frontend-dev",
+      "started_at": "2026-03-19T09:10:49.607Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:11:17.815Z",
+      "duration_ms": 28208
+    },
+    {
+      "agent_id": "ac06cf70b0e86021b",
+      "agent_type": "architect",
+      "started_at": "2026-03-19T09:10:56.599Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:13:52.402Z",
+      "duration_ms": 175803
+    },
+    {
+      "agent_id": "a134df8ab8fed5c88",
+      "agent_type": "frontend-dev",
+      "started_at": "2026-03-19T09:11:17.976Z",
+      "parent_mode": "none",
+      "status": "running"
+    },
+    {
+      "agent_id": "a1cb5627b434c9cb3",
+      "agent_type": "architect",
+      "started_at": "2026-03-19T09:13:52.562Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:14:11.836Z",
+      "duration_ms": 19274
+    },
+    {
+      "agent_id": "a9aeac1e63c2164df",
+      "agent_type": "fixer",
+      "started_at": "2026-03-19T09:14:14.821Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:20:25.666Z",
+      "duration_ms": 370845
+    },
+    {
+      "agent_id": "a81aa4a1322c5da5c",
+      "agent_type": "architect",
+      "started_at": "2026-03-19T09:14:56.615Z",
+      "parent_mode": "none",
+      "status": "running"
+    },
+    {
+      "agent_id": "a0ba60d9ebe168395",
+      "agent_type": "fixer",
+      "started_at": "2026-03-19T09:21:51.647Z",
+      "parent_mode": "none",
       "status": "running"
     }
   ],
-  "total_spawned": 3,
-  "total_completed": 1,
+  "total_spawned": 13,
+  "total_completed": 8,
   "total_failed": 0,
-  "last_updated": "2026-03-19T09:02:25.594Z"
+  "last_updated": "2026-03-19T09:21:51.748Z"
 }

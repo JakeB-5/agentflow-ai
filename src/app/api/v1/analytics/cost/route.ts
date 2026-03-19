@@ -33,7 +33,7 @@ export async function GET(request: NextRequest) {
           SUM(s.prompt_tokens + s.completion_tokens) as tokens
         FROM spans s
         JOIN traces t ON s.trace_id = t.id
-        WHERE t.project_id = ? AND t.started_at >= ? AND t.started_at <= ?
+        WHERE t.project_id = ? AND t.started_at >= ? AND t.started_at < date(?, '+1 day')
           AND s.kind = 'llm'
         GROUP BY s.model
         ORDER BY cost_usd DESC
@@ -46,7 +46,7 @@ export async function GET(request: NextRequest) {
           SUM(t.total_tokens) as tokens
         FROM traces t
         LEFT JOIN agents a ON t.agent_id = a.id
-        WHERE t.project_id = ? AND t.started_at >= ? AND t.started_at <= ?
+        WHERE t.project_id = ? AND t.started_at >= ? AND t.started_at < date(?, '+1 day')
         GROUP BY t.agent_id
         ORDER BY cost_usd DESC
       `).all(project.id, from, to) as typeof rows;
