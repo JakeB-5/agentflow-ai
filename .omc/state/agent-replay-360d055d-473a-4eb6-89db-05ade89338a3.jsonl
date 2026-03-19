@@ -1,0 +1,5 @@
+{"t":0,"agent":"a57804e","agent_type":"backend-dev","event":"agent_stop","success":true}
+{"t":0,"agent":"a8c3e6f","agent_type":"backend-dev","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a8c3e6f","agent_type":"backend-dev","event":"agent_stop","success":true,"duration_ms":26459}
+{"t":0,"agent":"a9d0371","agent_type":"frontend-dev","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"abdb6d5","agent_type":"sdk-dev","event":"agent_start","parent_mode":"none"}

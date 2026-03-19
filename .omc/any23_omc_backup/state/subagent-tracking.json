@@ -1,0 +1,33 @@
+{
+  "agents": [
+    {
+      "agent_id": "a8ceaceab4faf6e30",
+      "agent_type": "architect",
+      "started_at": "2026-03-19T08:46:33.556Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:49:32.488Z",
+      "duration_ms": 178932
+    },
+    {
+      "agent_id": "a26afdb046ea1c1d0",
+      "agent_type": "architect",
+      "started_at": "2026-03-19T08:49:39.176Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:49:51.529Z",
+      "duration_ms": 12353
+    },
+    {
+      "agent_id": "a57804e29fd5c2bf3",
+      "agent_type": "backend-dev",
+      "started_at": "2026-03-19T08:50:20.549Z",
+      "parent_mode": "none",
+      "status": "running"
+    }
+  ],
+  "total_spawned": 3,
+  "total_completed": 2,
+  "total_failed": 0,
+  "last_updated": "2026-03-19T08:50:20.652Z"
+}

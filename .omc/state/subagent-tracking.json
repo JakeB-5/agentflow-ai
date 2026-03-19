@@ -1,0 +1,31 @@
+{
+  "agents": [
+    {
+      "agent_id": "a8c3e6fd0fd3fe839",
+      "agent_type": "backend-dev",
+      "started_at": "2026-03-19T09:01:10.845Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:01:37.304Z",
+      "duration_ms": 26459
+    },
+    {
+      "agent_id": "a9d0371b2e7ba56bf",
+      "agent_type": "frontend-dev",
+      "started_at": "2026-03-19T09:02:01.517Z",
+      "parent_mode": "none",
+      "status": "running"
+    },
+    {
+      "agent_id": "abdb6d56b4d7c8a78",
+      "agent_type": "sdk-dev",
+      "started_at": "2026-03-19T09:02:25.491Z",
+      "parent_mode": "none",
+      "status": "running"
+    }
+  ],
+  "total_spawned": 3,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-03-19T09:02:25.594Z"
+}

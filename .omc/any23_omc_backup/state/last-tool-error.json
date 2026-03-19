@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"pnpm create next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \\\"@/*\\\" --use-pnpm --yes 2>&1\",\"timeout\":120000,\"description\":\"Initialize Next.js project with...",
+  "error": "Exit code 1\nThe directory any23 contains files that could conflict:\n\n  .omc/\n\nEither try using a new directory name, or remove the files listed above.",
+  "timestamp": "2026-03-19T08:50:45.900Z",
+  "retry_count": 1
+}

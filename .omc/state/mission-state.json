@@ -1,0 +1,81 @@
+{
+  "updatedAt": "2026-03-19T09:02:25.491Z",
+  "missions": [
+    {
+      "id": "session:360d055d-473a-4eb6-89db-05ade89338a3:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-03-19T09:01:10.845Z",
+      "updatedAt": "2026-03-19T09:02:25.491Z",
+      "status": "running",
+      "workerCount": 3,
+      "taskCounts": {
+        "total": 3,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 2,
+        "completed": 1,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "backend-dev:a8c3e6f",
+          "role": "backend-dev",
+          "ownership": "a8c3e6fd0fd3fe839",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:01:37.304Z"
+        },
+        {
+          "name": "frontend-dev:a9d0371",
+          "role": "frontend-dev",
+          "ownership": "a9d0371b2e7ba56bf",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:02:01.517Z"
+        },
+        {
+          "name": "sdk-dev:abdb6d5",
+          "role": "sdk-dev",
+          "ownership": "abdb6d56b4d7c8a78",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:02:25.491Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-stop:a8c3e6fd0fd3fe839:2026-03-19T09:01:37.304Z",
+          "at": "2026-03-19T09:01:37.304Z",
+          "kind": "completion",
+          "agent": "backend-dev:a8c3e6f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a8c3e6fd0fd3fe839"
+        },
+        {
+          "id": "session-start:a9d0371b2e7ba56bf:2026-03-19T09:02:01.517Z",
+          "at": "2026-03-19T09:02:01.517Z",
+          "kind": "update",
+          "agent": "frontend-dev:a9d0371",
+          "detail": "started frontend-dev:a9d0371",
+          "sourceKey": "session-start:a9d0371b2e7ba56bf"
+        },
+        {
+          "id": "session-start:abdb6d56b4d7c8a78:2026-03-19T09:02:25.491Z",
+          "at": "2026-03-19T09:02:25.491Z",
+          "kind": "update",
+          "agent": "sdk-dev:abdb6d5",
+          "detail": "started sdk-dev:abdb6d5",
+          "sourceKey": "session-start:abdb6d56b4d7c8a78"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/Users/jin/projects/anylabs/any23/.omc/architecture.md\"}",
+  "error": "File does not exist. Note: your current working directory is /Users/jin/projects/anylabs/any23.",
+  "timestamp": "2026-03-19T09:02:31.421Z",
+  "retry_count": 2
+}
